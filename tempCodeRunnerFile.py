@@ -1,3 +1,2 @@
-def avg(*args):
-    return sum(args)/len(args)
-print(avg(1,2,3,4,5))
+t1.join()
+# t2.join()

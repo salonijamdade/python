@@ -307,18 +307,18 @@
 # print(min)
 # print(max)
 
-a=[3,2,3,4,8,6,7,8]
-max =a[0]
-second=None
-for i in a:
-    if max<i:
-        second=max
-        max=i
-    elif i!=max and (second is None or i>second):
-        second=i
+# a=[3,2,3,4,8,6,7,8]
+# max =a[0]
+# second=None
+# for i in a:
+#     if max<i:
+#         second=max
+#         max=i
+#     elif i!=max and (second is None or i>second):
+#         second=i
 
-print(max)
-print(second)
+# print(max)
+# print(second)
 
 # a = [1, 2, 3, 4, 5]
 # b = [3, 4, 5, 6, 7]
