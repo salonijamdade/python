@@ -163,18 +163,21 @@
 # t1.join()
 # t2.join()
 
-from threading import Thread
-from time import sleep
+# from threading import Thread
+# from time import sleep
 
-def square(num):
-    print(f"square:{num*num}")
-    sleep(1)
-def cube(num):
-    print(f"cube:{num*num*num}")
+# def square(num):
+#     print(f"square:{num*num}")
+#     sleep(1)
+# def cube(num):
+#     print(f"cube:{num*num*num}")
 
-t1=Thread(target=square,args=(2,))
-t2=Thread(target=cube,args=(2,))
-t1.start()
-t2.start()
-t1.join()
-t2.join()
+# t1=Thread(target=square,args=(2,))
+# t2=Thread(target=cube,args=(2,))
+# t1.start()
+# t2.start()
+# t1.join()
+# t2.join()
+
+
+
